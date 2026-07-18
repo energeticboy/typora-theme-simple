@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Typora Theme Simple</title>
+<link rel="stylesheet" href="typora-theme-simple.css">
+<style>
+  body{margin:0}
+  .preview-badge{position:fixed;z-index:20;right:18px;top:16px;padding:7px 11px;color:#596783;background:rgba(255,255,255,.88);border:1px solid #dce4f4;border-radius:999px;box-shadow:0 5px 18px rgba(52,70,120,.1);font:600 10px/1.2 "Cascadia Code",Consolas,monospace;letter-spacing:.12em;backdrop-filter:blur(12px)}
+  @media(max-width:680px){.preview-badge{display:none}}
+</style>
+
+</head>
+<body>
+<div class="preview-badge">THEME PREVIEW</div>
+<main id="write">
+<h1 id="typora-theme-simple">Typora Theme Simple</h1>
+<blockquote>
+<p>一款为中文技术文档与日常笔记设计的浅色主题。白色保持呼吸感，钴蓝建立秩序，紫罗兰负责强调。</p>
+</blockquote>
+<h2 id="清晰是设计的第一原则">清晰，是设计的第一原则</h2>
+<p>正文采用适合长时间阅读的行高与 900px 最大宽度。这里包含
+<strong>粗体内容</strong>、<em>斜体内容</em>、<del>删除内容</del>、<code>inline code</code>、<a
+href="https://typora.io/">链接</a> 和 <kbd>Ctrl</kbd> +
+<kbd>P</kbd>。</p>
+<ul class="task-list">
+<li><label><input type="checkbox"
+checked="" />清楚的标题层级</label></li>
+<li><label><input type="checkbox"
+checked="" />克制的白蓝紫配色</label></li>
+<li><label><input type="checkbox"
+checked="" />有辨识度的代码框</label></li>
+<li><label><input type="checkbox" />在你的 Typora
+中完成最终检查</label></li>
+</ul>
+<h3 id="aurora-code-deck">Aurora Code Deck</h3>
+<p>代码区不是一块沉重的深色矩形，而是一张轻盈的“代码卡片”。渐变顶轨和语言标签建立识别，低饱和底色减少长时间阅读的视觉压力。</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> theme <span class="op">=</span> {</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">name</span><span class="op">:</span> <span class="st">&#39;Typora Theme Simple&#39;</span><span class="op">,</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">palette</span><span class="op">:</span> [<span class="st">&#39;#356dff&#39;</span><span class="op">,</span> <span class="st">&#39;#7758e8&#39;</span>]<span class="op">,</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">codeDeck</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">preview</span>(<span class="bu">document</span>) {</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="bu">document</span><span class="op">.</span><span class="fu">render</span>(theme)<span class="op">;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> dataclasses <span class="im">import</span> dataclass</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="at">@dataclass</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Theme:</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>    name: <span class="bu">str</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>    primary: <span class="bu">str</span> <span class="op">=</span> <span class="st">&quot;#356dff&quot;</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>    accent: <span class="bu">str</span> <span class="op">=</span> <span class="st">&quot;#7758e8&quot;</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(Theme(<span class="st">&quot;Simple&quot;</span>))</span></code></pre></div>
+<h2 id="信息保持有序">信息保持有序</h2>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">元素</th>
+<th style="text-align: left;">设计方式</th>
+<th style="text-align: center;">状态</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">标题</td>
+<td style="text-align: left;">蓝紫层级标记与充足留白</td>
+<td style="text-align: center;">完成</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">引用</td>
+<td style="text-align: left;">浅色渐变背景与蓝色边轨</td>
+<td style="text-align: center;">完成</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">表格</td>
+<td style="text-align: left;">轻边框、渐变表头、悬停反馈</td>
+<td style="text-align: center;">完成</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">代码</td>
+<td style="text-align: left;">Aurora Code Deck</td>
+<td style="text-align: center;">完成</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>设计提示：</strong>
+简约不等于没有细节，而是让每一个细节都承担明确的作用。</p>
+</blockquote>
+<h3 id="列表与脚注">列表与脚注</h3>
+<ol type="1">
+<li>使用系统字体，离线可用。</li>
+<li>适配 Typora 编辑态、源码模式和打印导出。</li>
+<li>响应式布局可在窄窗口中保持可读性。<a href="#fn1"
+class="footnote-ref" id="fnref1"
+role="doc-noteref"><sup>1</sup></a></li>
+</ol>
+<hr />
+<p style="text-align:center">
+<small>Write clearly · Think deeply · Keep it simple</small>
+</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document"
+role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>这是脚注样式示例，使用浅紫色编号胶囊。<a href="#fnref1"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</main>
+</body>
+</html>

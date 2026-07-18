@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Markdown 主题完整样式测试</title>
+<link rel="stylesheet" href="typora-theme-simple.css">
+<style>
+  body{margin:0}
+  .preview-badge{position:fixed;z-index:20;right:18px;top:16px;padding:7px 11px;color:#596783;background:rgba(255,255,255,.88);border:1px solid #dce4f4;border-radius:999px;box-shadow:0 5px 18px rgba(52,70,120,.1);font:600 10px/1.2 "Cascadia Code",Consolas,monospace;letter-spacing:.12em;backdrop-filter:blur(12px)}
+  @media(max-width:680px){.preview-badge{display:none}}
+</style>
+
+</head>
+<body>
+<div class="preview-badge">THEME PREVIEW</div>
+<main id="write">
+<h1 id="markdown-主题完整样式测试">Markdown 主题完整样式测试</h1>
+<blockquote>
+<p>本文档是一份面向 <strong>Typora / GitHub Flavored
+Markdown（GFM）</strong> 的主题测试页，同时包含部分 Typora
+扩展、数学公式、Mermaid 图表及原生 HTML。不同 Markdown
+渲染器支持范围不同；未渲染的扩展语法也可以帮助你发现兼容性差异。</p>
+</blockquote>
+<p>[TOC]</p>
+<hr />
+<h2 id="标题-heading">1. 标题 Heading</h2>
+<p>下面依次展示六级 ATX
+标题。建议检查字号、字重、行高、上下间距、颜色以及锚点图标。</p>
+<h1 id="一级标题-h1">一级标题 H1</h1>
+<h2 id="二级标题-h2">二级标题 H2</h2>
+<h3 id="三级标题-h3">三级标题 H3</h3>
+<h4 id="四级标题-h4">四级标题 H4</h4>
+<h5 id="五级标题-h5">五级标题 H5</h5>
+<h6 id="六级标题-h6">六级标题 H6</h6>
+<h1 id="一级标题setext-写法">一级标题（Setext 写法）</h1>
+<h2 id="二级标题setext-写法">二级标题（Setext 写法）</h2>
+<hr />
+<h2 id="段落换行与分隔线">2. 段落、换行与分隔线</h2>
+<p>这是一个普通段落。Markdown
+会将连续文本组合为一个段落。主题需要为正文设置合适的字体、字号、行高、字间距、段落间距、前景色与背景色。为了观察较长文本的排版效果，这里补充一些内容：春江潮水连海平，海上明月共潮生。滟滟随波千万里，何处春江无月明。</p>
+<p>这是第二个段落。段落之间由一个空行分隔。中文、English、数字
+1234567890 和标点符号，。！？；：“”’’（）【】《》可以混合显示。</p>
+<p>这一行末尾有两个空格，用于产生硬换行。<br />
+这是硬换行后的内容。</p>
+<p>这一行使用 HTML 换行标签。<br> 这是 <code>&lt;br&gt;</code>
+后的内容。</p>
+<p>下面是三种水平分隔线：</p>
+<hr />
+<hr />
+<hr />
+<hr />
+<h2 id="行内文本样式">3. 行内文本样式</h2>
+<h3 id="强调删除高亮">3.1 强调、删除、高亮</h3>
+<ul>
+<li><em>斜体文本（星号）</em></li>
+<li><em>斜体文本（下划线）</em></li>
+<li><strong>粗体文本（星号）</strong></li>
+<li><strong>粗体文本（下划线）</strong></li>
+<li><strong><em>粗斜体文本</em></strong></li>
+<li><strong><em>粗斜体文本</em></strong></li>
+<li><del>删除线文本</del></li>
+<li>==高亮文本（Typora 扩展）==</li>
+<li><strong>粗体中包含 <em>斜体</em> 与 <del>删除线</del></strong></li>
+<li>普通文字、<strong>粗体</strong>、<em>斜体</em>、<strong><em>粗斜体</em></strong>、<del>删除线</del>、==高亮==混排。</li>
+</ul>
+<h3 id="行内代码键盘按键与变量">3.2 行内代码、键盘按键与变量</h3>
+<p>行内代码：<code>const answer = 42;</code>、<code>npm run build</code>、<code>&lt;section class="card"&gt;</code>。</p>
+<p>包含反引号的行内代码：<code>使用 `code` 标记代码</code>。</p>
+<p>键盘按键：<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>，以及
+<kbd>⌘</kbd> + <kbd>K</kbd>。</p>
+<p>变量示例：<var>x</var> + <var>y</var> = <var>z</var>。</p>
+<h3 id="上标下标下划线与注音">3.3 上标、下标、下划线与注音</h3>
+<ul>
+<li>上标（Typora 扩展）：X<sup>2</sup>、10<sup>n</sup></li>
+<li>下标（Typora 扩展）：H<sub>2</sub>O、CO<sub>2</sub></li>
+<li>HTML 上标：E = mc<sup>2</sup></li>
+<li>HTML 下标：H<sub>2</sub>SO<sub>4</sub></li>
+<li>HTML 下划线：<u>下划线文本</u></li>
+<li>插入文本：<ins>新增内容</ins></li>
+<li>小号文本：<small>这是一段 small 文本</small></li>
+<li>注音：<ruby>汉<rt>hàn</rt>字<rt>zì</rt></ruby></li>
+</ul>
+<h3 id="转义字符与实体">3.4 转义字符与实体</h3>
+<p>转义后的 Markdown 符号：*不是斜体*、#
+不是标题、[不是链接]、`不是代码`、\ 反斜杠。</p>
+<p>HTML 实体：© ® ™   &lt;tag&gt; &amp; "text" — …</p>
+<hr />
+<h2 id="引用-blockquote">4. 引用 Blockquote</h2>
+<blockquote>
+<p>这是一级引用。可以检查左侧边框、背景色、内边距与文字颜色。</p>
+<p>引用中可以有第二个段落，也可以包含
+<strong>粗体</strong>、<em>斜体</em>、<code>行内代码</code> 和 <a
+href="https://typora.io/">链接</a>。</p>
+</blockquote>
+<blockquote>
+<p>一级引用</p>
+<blockquote>
+<p>二级嵌套引用</p>
+<blockquote>
+<p>三级嵌套引用</p>
+</blockquote>
+</blockquote>
+</blockquote>
+<blockquote>
+<h3 id="引用中的标题">引用中的标题</h3>
+<ul>
+<li>引用中的列表项一</li>
+<li>引用中的列表项二</li>
+</ul>
+<div class="sourceCode" id="cb1"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">console</span><span class="op">.</span><span class="fu">log</span>(<span class="st">&#39;引用中的代码块&#39;</span>)<span class="op">;</span></span></code></pre></div>
+</blockquote>
+<hr />
+<h2 id="列表-list">5. 列表 List</h2>
+<h3 id="无序列表">5.1 无序列表</h3>
+<ul>
+<li><p>使用减号的项目</p></li>
+<li><p>第二个项目</p>
+<ul>
+<li>二级项目
+<ul>
+<li>三级项目
+<ul>
+<li>四级项目</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><p>最后一个项目</p></li>
+<li><p>使用星号的项目</p></li>
+<li><p>第二个项目</p></li>
+<li><p>使用加号的项目</p></li>
+<li><p>第二个项目</p></li>
+</ul>
+<h3 id="有序列表">5.2 有序列表</h3>
+<ol type="1">
+<li>第一项</li>
+<li>第二项</li>
+<li>第三项
+<ol type="1">
+<li>二级有序项</li>
+<li>第二个二级项
+<ol type="1">
+<li>三级有序项</li>
+</ol></li>
+</ol></li>
+<li>第四项</li>
+</ol>
+<p>从指定数字开始：</p>
+<ol start="5" type="1">
+<li>第五项</li>
+<li>第六项</li>
+<li>第七项</li>
+</ol>
+<h3 id="混合列表与多段内容">5.3 混合列表与多段内容</h3>
+<ol type="1">
+<li><p><strong>安装依赖</strong></p>
+<p>在列表项中放置一个独立段落，用于检查缩进与段落间距。</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install</span></code></pre></div></li>
+<li><p><strong>运行项目</strong></p>
+<ul>
+<li>开发环境：<code>npm run dev</code></li>
+<li>生产构建：<code>npm run build</code></li>
+</ul></li>
+<li><p><strong>完成检查</strong></p></li>
+</ol>
+<h3 id="任务列表">5.4 任务列表</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" />已完成任务</label></li>
+<li><label><input type="checkbox"
+checked="" />另一个已完成任务</label></li>
+<li><label><input type="checkbox" />未完成任务</label></li>
+<li><label><input type="checkbox" />包含子任务</label>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" />已完成子任务</label></li>
+<li><label><input type="checkbox" />未完成子任务</label></li>
+<li><label><input
+type="checkbox" />禁用或只读状态需由应用决定</label></li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="链接-link">6. 链接 Link</h2>
+<ul>
+<li>行内链接：<a href="https://typora.io/">Typora 官网</a></li>
+<li>带标题链接：<a href="https://www.markdownguide.org/"
+title="Markdown Guide">Markdown Guide</a></li>
+<li>自动 URL：<a
+href="https://example.com/path?query=markdown&amp;lang=zh"
+class="uri">https://example.com/path?query=markdown&amp;lang=zh</a></li>
+<li>自动邮箱：<a href="mailto:test@example.com"
+class="email">test@example.com</a></li>
+<li>GFM 自动识别链接：https://github.com/</li>
+<li>页内锚点：<a href="#8-表格-table">跳转到“表格”</a></li>
+<li>相对链接：<a href="./markdown-theme-test.md">当前文档</a></li>
+<li>脚注链接示例见后文。<a href="#fn1" class="footnote-ref" id="fnref1"
+role="doc-noteref"><sup>1</sup></a></li>
+</ul>
+<p>这是一个<a href="https://typora.io/"
+title="Typora">引用式链接</a>，这是另一个<a
+href="https://commonmark.org/">简写引用链接</a>。</p>
+<hr />
+<h2 id="图片-image">7. 图片 Image</h2>
+<blockquote>
+<p>以下网络图片需要联网加载；<code>alt</code>
+文本可用于观察图片加载失败时的样式。</p>
+</blockquote>
+<p>普通 Markdown 图片：</p>
+<figure>
+<img
+src="https://placehold.co/640x240/2b6cb0/ffffff?text=Markdown+Theme+Preview"
+title="示例图片标题" alt="640 × 240 示例图片" />
+<figcaption aria-hidden="true">640 × 240 示例图片</figcaption>
+</figure>
+<p>带链接的图片：</p>
+<p><a href="https://typora.io/"><img
+src="https://placehold.co/320x160/805ad5/ffffff?text=Click+Me"
+alt="可点击的示例图片" /></a></p>
+<p>引用式图片：</p>
+<figure>
+<img
+src="https://placehold.co/480x180/2f855a/ffffff?text=Reference+Image"
+alt="引用式图片" />
+<figcaption aria-hidden="true">引用式图片</figcaption>
+</figure>
+<p>加载失败图片（用于测试 alt 文本、边框和占位状态）：</p>
+<figure>
+<img src="./assets/not-found-image.png" alt="这张图片故意加载失败" />
+<figcaption aria-hidden="true">这张图片故意加载失败</figcaption>
+</figure>
+<p>HTML 图片尺寸与说明文字：</p>
+<figure style="text-align:center;">
+<img src="https://placehold.co/420x180/c05621/ffffff?text=HTML+Image" alt="HTML 示例图片" width="420">
+<figcaption>
+图 1：使用 figure 与 figcaption 的图片说明
+</figcaption>
+</figure>
+<hr />
+<h2 id="表格-table">8. 表格 Table</h2>
+<h3 id="对齐方式">8.1 对齐方式</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">左对齐</th>
+<th style="text-align: center;">居中对齐</th>
+<th style="text-align: right;">右对齐</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">文本</td>
+<td style="text-align: center;">文本</td>
+<td style="text-align: right;">123.45</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>粗体</strong></td>
+<td style="text-align: center;"><em>斜体</em></td>
+<td style="text-align: right;"><code>code</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a
+href="https://example.com">链接</a></td>
+<td style="text-align: center;"><del>删除</del></td>
+<td style="text-align: right;">¥9,999.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">中文内容</td>
+<td style="text-align: center;">English</td>
+<td style="text-align: right;">42%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="内容较长的表格">8.2 内容较长的表格</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>功能</th>
+<th>语法示例</th>
+<th>用途说明</th>
+<th>支持情况</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>标题</td>
+<td><code>## Heading</code></td>
+<td>构建文档层级结构，并可生成目录与锚点</td>
+<td>CommonMark</td>
+</tr>
+<tr class="even">
+<td>任务列表</td>
+<td><code>- [x] Done</code></td>
+<td>表示待办、进行中或已完成事项</td>
+<td>GFM</td>
+</tr>
+<tr class="odd">
+<td>数学公式</td>
+<td><code>$E=mc^2$</code></td>
+<td>展示行内或块级数学内容</td>
+<td>Typora / LaTeX</td>
+</tr>
+<tr class="even">
+<td>图表</td>
+<td><code>``<code>mermaid&lt;/code&gt; | 使用文本描述流程图、时序图等 | Typora 扩展 | | 脚注 |</code><a
+href="#fn2" class="footnote-ref" id="fnref2"
+role="doc-noteref"><sup>2</sup></a>`</td>
+<td>添加补充说明与参考资料</td>
+<td>多数编辑器扩展</td>
+</tr>
+</tbody>
+</table>
+<h3 id="特殊字符">8.3 特殊字符</h3>
+<table>
+<thead>
+<tr class="header">
+<th>内容</th>
+<th>显示结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>转义竖线</td>
+<td>A | B</td>
+</tr>
+<tr class="even">
+<td>HTML 换行</td>
+<td>第一行<br>第二行</td>
+</tr>
+<tr class="odd">
+<td>行内样式</td>
+<td><strong>粗体</strong>、<em>斜体</em>、<code>代码</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="代码-code">9. 代码 Code</h2>
+<h3 id="行内代码">9.1 行内代码</h3>
+<p>使用 <code>git status</code> 查看状态，使用 <code>git add .</code>
+暂存文件。CSS 变量示例：<code>--primary-color: #3b82f6;</code>。</p>
+<h3 id="缩进代码块">9.2 缩进代码块</h3>
+<pre><code>这是使用四个空格缩进的代码块。
+function indentedCode() {
+  return true;
+}</code></pre>
+<h3 id="无语言代码块">9.3 无语言代码块</h3>
+<pre><code>纯文本代码块
+第二行：!@#$%^&amp;*()_+-=[]{}|;:&#39;,.&lt;&gt;/?
+第三行包含很长的内容，用来测试代码块横向滚动而不是破坏页面宽度：ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789</code></pre>
+<h3 id="javascript">9.4 JavaScript</h3>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> theme <span class="op">=</span> {</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">name</span><span class="op">:</span> <span class="st">&#39;My Markdown Theme&#39;</span><span class="op">,</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">darkMode</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">colors</span><span class="op">:</span> [<span class="st">&#39;#3b82f6&#39;</span><span class="op">,</span> <span class="st">&#39;#8b5cf6&#39;</span><span class="op">,</span> <span class="st">&#39;#10b981&#39;</span>]<span class="op">,</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">greet</span>(name <span class="op">=</span> <span class="st">&#39;Markdown&#39;</span>) {</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="bu">console</span><span class="op">.</span><span class="fu">log</span>(<span class="vs">`Hello, </span><span class="sc">${</span>name<span class="sc">}</span><span class="vs">!`</span>)<span class="op">;</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> { <span class="dt">success</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span> <span class="dt">timestamp</span><span class="op">:</span> <span class="bu">Date</span><span class="op">.</span><span class="fu">now</span>() }<span class="op">;</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a><span class="fu">greet</span>()<span class="op">;</span></span></code></pre></div>
+<h3 id="typescript">9.5 TypeScript</h3>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode typescript"><code class="sourceCode typescript"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">interface</span> ThemeOptions {</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  name<span class="op">:</span> <span class="dt">string</span><span class="op">;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  darkMode<span class="op">?:</span> <span class="dt">boolean</span><span class="op">;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  fontSize<span class="op">:</span> <span class="dt">number</span><span class="op">;</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> options<span class="op">:</span> ThemeOptions <span class="op">=</span> {</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>  name<span class="op">:</span> <span class="st">&#39;Oceanic&#39;</span><span class="op">,</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>  darkMode<span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>  fontSize<span class="op">:</span> <span class="dv">16</span><span class="op">,</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span></code></pre></div>
+<h3 id="html">9.6 HTML</h3>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode html"><code class="sourceCode html"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">article</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;markdown-body&quot;</span><span class="dt">&gt;</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>标题<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">p</span><span class="dt">&gt;</span>一段包含 <span class="dt">&lt;</span><span class="kw">strong</span><span class="dt">&gt;</span>强调内容<span class="dt">&lt;/</span><span class="kw">strong</span><span class="dt">&gt;</span> 的文字。<span class="dt">&lt;/</span><span class="kw">p</span><span class="dt">&gt;</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">button</span><span class="ot"> type</span><span class="op">=</span><span class="st">&quot;button&quot;</span><span class="ot"> aria-label</span><span class="op">=</span><span class="st">&quot;测试按钮&quot;</span><span class="dt">&gt;</span>Click me<span class="dt">&lt;/</span><span class="kw">button</span><span class="dt">&gt;</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">article</span><span class="dt">&gt;</span></span></code></pre></div>
+<h3 id="css">9.7 CSS</h3>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode css"><code class="sourceCode css"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="in">:root</span> {</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="va">--primary-color</span><span class="ch">:</span> <span class="cn">#2563eb</span><span class="op">;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="va">--text-color</span><span class="ch">:</span> <span class="cn">#1f2937</span><span class="op">;</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="va">--surface-color</span><span class="ch">:</span> <span class="cn">#ffffff</span><span class="op">;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="fu">.markdown-body</span> {</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="fu">var(</span><span class="va">--text-color</span><span class="fu">)</span><span class="op">;</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  <span class="kw">background</span><span class="ch">:</span> <span class="fu">var(</span><span class="va">--surface-color</span><span class="fu">)</span><span class="op">;</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font</span><span class="ch">:</span> <span class="dv">16</span><span class="dt">px</span>/<span class="dv">1.75</span> <span class="dv">system-ui</span><span class="op">,</span> <span class="dv">sans-serif</span><span class="op">;</span></span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a><span class="im">@media</span> <span class="fu">(</span><span class="kw">prefers-color-scheme</span><span class="ch">:</span> <span class="dv">dark</span><span class="fu">)</span> {</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>  <span class="in">:root</span> { <span class="va">--text-color</span><span class="ch">:</span> <span class="cn">#e5e7eb</span><span class="op">;</span> <span class="va">--surface-color</span><span class="ch">:</span> <span class="cn">#111827</span><span class="op">;</span> }</span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<h3 id="json">9.8 JSON</h3>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode json"><code class="sourceCode json"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;name&quot;</span><span class="fu">:</span> <span class="st">&quot;markdown-theme-test&quot;</span><span class="fu">,</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;version&quot;</span><span class="fu">:</span> <span class="st">&quot;1.0.0&quot;</span><span class="fu">,</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;enabled&quot;</span><span class="fu">:</span> <span class="kw">true</span><span class="fu">,</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;keywords&quot;</span><span class="fu">:</span> <span class="ot">[</span><span class="st">&quot;markdown&quot;</span><span class="ot">,</span> <span class="st">&quot;typora&quot;</span><span class="ot">,</span> <span class="st">&quot;theme&quot;</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&quot;settings&quot;</span><span class="fu">:</span> <span class="kw">null</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div>
+<h3 id="python">9.9 Python</h3>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> dataclasses <span class="im">import</span> dataclass</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="at">@dataclass</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Theme:</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    name: <span class="bu">str</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    foreground: <span class="bu">str</span> <span class="op">=</span> <span class="st">&quot;#1f2937&quot;</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    background: <span class="bu">str</span> <span class="op">=</span> <span class="st">&quot;#ffffff&quot;</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> describe(<span class="va">self</span>) <span class="op">-&gt;</span> <span class="bu">str</span>:</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="ss">f&quot;</span><span class="sc">{</span><span class="va">self</span><span class="sc">.</span>name<span class="sc">}</span><span class="ss">: </span><span class="sc">{</span><span class="va">self</span><span class="sc">.</span>foreground<span class="sc">}</span><span class="ss"> on </span><span class="sc">{</span><span class="va">self</span><span class="sc">.</span>background<span class="sc">}</span><span class="ss">&quot;</span></span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(Theme(<span class="st">&quot;Demo&quot;</span>).describe())</span></code></pre></div>
+<h3 id="shell-powershell-sql-diff">9.10 Shell / PowerShell / SQL /
+Diff</h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co">#!/usr/bin/env bash</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="bu">set</span> <span class="at">-euo</span> pipefail</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="st">&quot;Build theme&quot;</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> run build</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="va">$ThemeName</span> <span class="op">=</span> <span class="st">&#39;Demo&#39;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Get-ChildItem</span> <span class="op">-</span>Filter <span class="st">&#39;*.css&#39;</span> <span class="op">|</span> <span class="fu">ForEach-Object</span> <span class="op">{</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">Write-Host</span> <span class="st">&quot;Found: </span><span class="op">$(</span><span class="va">$_</span><span class="op">.</span><span class="fu">Name</span><span class="op">)</span><span class="st">&quot;</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode sql"><code class="sourceCode sql"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="kw">SELECT</span> <span class="kw">id</span>, name, created_at</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="kw">FROM</span> themes</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="kw">WHERE</span> enabled <span class="op">=</span> <span class="kw">TRUE</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="kw">ORDER</span> <span class="kw">BY</span> created_at <span class="kw">DESC</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="kw">LIMIT</span> <span class="dv">10</span>;</span></code></pre></div>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode diff"><code class="sourceCode diff"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="st">- --primary-color: #2563eb;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="va">+ --primary-color: #7c3aed;</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  --text-color: #1f2937;</span></code></pre></div>
+<hr />
+<h2 id="数学公式-math">10. 数学公式 Math</h2>
+<blockquote>
+<p>需要在 Typora
+设置中启用数学公式。请检查公式颜色、大小、背景、横向滚动和编号位置。</p>
+</blockquote>
+<h3 id="行内公式">10.1 行内公式</h3>
+<p>质能方程
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E = mc^2</annotation></semantics></math>，勾股定理
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2+b^2=c^2</annotation></semantics></math>，欧拉恒等式
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>π</mi></mrow></msup><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">e^{i\pi}+1=0</annotation></semantics></math>，行列式
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>det</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\det(A)</annotation></semantics></math>。</p>
+<h3 id="块级公式">10.2 块级公式</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mo>−</mo><mi>b</mi><mo>±</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac><annotation encoding="application/x-tex">
+\frac{-b \pm \sqrt{b^2-4ac}}{2a}
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mrow><mo>+</mo><mi>∞</mi></mrow></msubsup><msup><mi>e</mi><mrow><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mo>=</mo><msqrt><mi>π</mi></msqrt></mrow><annotation encoding="application/x-tex">
+\int_{-\infty}^{+\infty} e^{-x^2}\,dx = \sqrt{\pi}
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝐀</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>5</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>6</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>7</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>8</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>9</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">
+\mathbf{A} =
+\begin{bmatrix}
+1 &amp; 2 &amp; 3 \\
+4 &amp; 5 &amp; 6 \\
+7 &amp; 8 &amp; 9
+\end{bmatrix}
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi><mi>b</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned}
+f(x) &amp;= (x+a)(x+b) \\
+     &amp;= x^2 + (a+b)x + ab
+\end{aligned}
+</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+P(A \mid B) = \frac{P(B \mid A)P(A)}{P(B)}
+</annotation></semantics></math></p>
+<hr />
+<h2 id="脚注-footnote">11. 脚注 Footnote</h2>
+<p>这是一条普通脚注。<a href="#fn3" class="footnote-ref" id="fnref3"
+role="doc-noteref"><sup>3</sup></a></p>
+<p>同一个脚注可以被正文引用，用于补充解释、给出资料来源或添加旁注。<a
+href="#fn4" class="footnote-ref" id="fnref4"
+role="doc-noteref"><sup>4</sup></a></p>
+<p>还可以使用命名脚注。<a href="#fn5" class="footnote-ref" id="fnref5"
+role="doc-noteref"><sup>5</sup></a></p>
+<hr />
+<h2 id="定义列表-definition-list扩展语法">12. 定义列表 Definition
+List（扩展语法）</h2>
+<dl>
+<dt>Markdown</dt>
+<dd>
+一种轻量级标记语言，强调易读、易写。
+</dd>
+<dt>Typora</dt>
+<dd>
+一款所见即所得的 Markdown 编辑器。
+</dd>
+<dd>
+支持数学公式、流程图、脚注等扩展能力。
+</dd>
+<dt>主题 Theme</dt>
+<dd>
+控制文档的字体、颜色、间距、边框以及各类元素的视觉效果。
+</dd>
+</dl>
+<hr />
+<h2 id="emoji-与特殊符号">13. Emoji 与特殊符号</h2>
+<p>Emoji 短代码（取决于渲染器）：:smile: :heart: :rocket: :warning:
+:white_check_mark: :x:</p>
+<p>原生 Emoji：😀 😎 🎉 🚀 ✅ ❌ ⚠️ 💡 📌 🧪 🎨 🌙 ☀️</p>
+<p>常用符号：← → ↑ ↓ ↔︎ ⇒ ⇔ ✓ ✗ ★ ☆ ♥ ♠ ♣ ♦ ∞ ≈ ≠ ≤ ≥ ± × ÷ ℃ ㎡</p>
+<hr />
+<h2 id="mermaid-图表">14. Mermaid 图表</h2>
+<blockquote>
+<p>需要启用 Mermaid。较旧的 Mermaid
+版本可能不支持本节中的某些图表类型。</p>
+</blockquote>
+<h3 id="流程图">14.1 流程图</h3>
+<pre class="mermaid"><code>flowchart LR
+    A([开始]) --&gt; B{主题是否加载?}
+    B -- 是 --&gt; C[检查排版]
+    B -- 否 --&gt; D[检查 CSS 文件名与路径]
+    C --&gt; E[调整颜色和间距]
+    D --&gt; C
+    E --&gt; F([完成])</code></pre>
+<h3 id="时序图">14.2 时序图</h3>
+<pre class="mermaid"><code>sequenceDiagram
+    autonumber
+    participant U as 用户
+    participant T as Typora
+    participant C as Theme CSS
+    U-&gt;&gt;T: 打开 Markdown 文档
+    T-&gt;&gt;C: 加载主题样式
+    C--&gt;&gt;T: 返回排版规则
+    T--&gt;&gt;U: 渲染预览</code></pre>
+<h3 id="类图">14.3 类图</h3>
+<pre class="mermaid"><code>classDiagram
+    class Theme {
+      +String name
+      +Boolean darkMode
+      +load()
+      +preview()
+    }
+    class Typography {
+      +String fontFamily
+      +Number fontSize
+    }
+    Theme *-- Typography</code></pre>
+<h3 id="状态图">14.4 状态图</h3>
+<pre class="mermaid"><code>stateDiagram-v2
+    [*] --&gt; Draft
+    Draft --&gt; Preview: 打开预览
+    Preview --&gt; Editing: 发现问题
+    Editing --&gt; Preview: 保存 CSS
+    Preview --&gt; Published: 验证通过
+    Published --&gt; [*]</code></pre>
+<h3 id="实体关系图">14.5 实体关系图</h3>
+<pre class="mermaid"><code>erDiagram
+    THEME ||--o{ COMPONENT : contains
+    THEME {
+      string name
+      boolean dark_mode
+    }
+    COMPONENT {
+      string selector
+      string style
+    }</code></pre>
+<h3 id="饼图">14.6 饼图</h3>
+<pre class="mermaid"><code>pie showData
+    title 主题样式检查占比
+    &quot;排版&quot; : 35
+    &quot;颜色&quot; : 25
+    &quot;间距&quot; : 20
+    &quot;组件&quot; : 20</code></pre>
+<h3 id="甘特图">14.7 甘特图</h3>
+<pre class="mermaid"><code>gantt
+    title Markdown 主题制作计划
+    dateFormat YYYY-MM-DD
+    section 设计
+    确定色板     :done, a1, 2026-07-18, 1d
+    设计排版     :active, a2, after a1, 2d
+    section 开发
+    编写 CSS     :a3, after a2, 3d
+    验证与修复   :a4, after a3, 2d</code></pre>
+<hr />
+<h2 id="其他图表扩展">15. 其他图表扩展</h2>
+<h3 id="flowchart.js部分-typora-版本支持">15.1 Flowchart.js（部分 Typora
+版本支持）</h3>
+<pre class="flow"><code>st=&gt;start: 开始
+op=&gt;operation: 编写主题
+test=&gt;condition: 验证通过？
+e=&gt;end: 完成
+st-&gt;op-&gt;test
+test(yes)-&gt;e
+test(no)-&gt;op</code></pre>
+<h3 id="sequence部分-typora-版本支持">15.2 Sequence（部分 Typora
+版本支持）</h3>
+<pre class="sequence"><code>用户-&gt;Typora: 打开文档
+Typora-&gt;主题: 加载 CSS
+主题--&gt;Typora: 返回样式
+Typora--&gt;用户: 展示结果</code></pre>
+<hr />
+<h2 id="原生-html-元素">16. 原生 HTML 元素</h2>
+<blockquote>
+<p>Markdown 中是否允许原生 HTML 取决于编辑器设置。以下内容用于检查主题对
+HTML 元素的兼容性。</p>
+</blockquote>
+<h3 id="折叠区域">16.1 折叠区域</h3>
+<details>
+<summary>
+<strong>点击展开详细内容</strong>
+</summary>
+<p>这里是折叠区域中的内容。</p>
+<ul>
+<li>列表项
+<ul>
+<li><code>行内代码</code></li>
+<li><strong>强调文本</strong></li>
+</ul></li>
+</ul>
+</details>
+<h3 id="标记状态与进度">16.2 标记、状态与进度</h3>
+<p>
+<mark>mark 高亮</mark>、 <del>del 删除</del>、 <ins>ins 插入</ins>、
+<s>s 不再准确</s>、 <abbr title="HyperText Markup Language">HTML</abbr>
+</p>
+<p><label for="theme-progress">主题完成度：</label>
+<progress id="theme-progress" max="100" value="72">72%</progress></p>
+<p>
+仪表：<meter min="0" max="100" low="40" high="80" optimum="90" value="86">86</meter>
+</p>
+<h3 id="按钮输入框与选择框通常不可交互或受编辑器限制">16.3
+按钮、输入框与选择框（通常不可交互或受编辑器限制）</h3>
+<p>
+<button type="button">
+普通按钮
+</button>
+<input type="text" value="文本输入框" aria-label="文本输入框">
+<select aria-label="主题模式"> <option>浅色模式</option>
+<option>深色模式</option> </select>
+</p>
+<h3 id="对齐与颜色">16.4 对齐与颜色</h3>
+<p style="text-align:left;">
+左对齐文本
+</p>
+<p style="text-align:center;">
+居中对齐文本
+</p>
+<p style="text-align:right;">
+右对齐文本
+</p>
+<div style="display:flex; gap:12px; flex-wrap:wrap; margin:1em 0;">
+<p><span
+style="display:inline-block; padding:8px 14px; color:#fff; background:#2563eb; border-radius:6px;">Primary</span>
+<span
+style="display:inline-block; padding:8px 14px; color:#fff; background:#16a34a; border-radius:6px;">Success</span>
+<span
+style="display:inline-block; padding:8px 14px; color:#111827; background:#facc15; border-radius:6px;">Warning</span>
+<span
+style="display:inline-block; padding:8px 14px; color:#fff; background:#dc2626; border-radius:6px;">Danger</span></p>
+</div>
+<h3 id="自包含-svg">16.5 自包含 SVG</h3>
+<svg viewBox="0 0 640 180" role="img" aria-label="主题色板示例" style="width:100%; max-width:640px; border-radius:10px;">
+<rect width="640" height="180" rx="12" fill="#0f172a"/>
+<circle cx="90" cy="90" r="48" fill="#38bdf8"/>
+<circle cx="200" cy="90" r="48" fill="#818cf8"/>
+<circle cx="310" cy="90" r="48" fill="#c084fc"/>
+<circle cx="420" cy="90" r="48" fill="#f472b6"/>
+<circle cx="530" cy="90" r="48" fill="#fb7185"/>
+<text x="320" y="165" fill="#e2e8f0" text-anchor="middle" font-size="15">Inline
+SVG Color Palette</text>
+</svg>
+<hr />
+<h2 id="html-注释">17. HTML 注释</h2>
+<p>下面有一条 HTML
+注释，它在正常预览中不应显示，但在源码模式中可见。</p>
+<!-- 这是一条 HTML 注释：用于记录主题开发备注。 -->
+<p>上方注释结束。</p>
+<hr />
+<h2 id="长文本与边界情况">18. 长文本与边界情况</h2>
+<h3 id="超长英文单词和-url">18.1 超长英文单词和 URL</h3>
+<p>超长单词用于检查自动换行与溢出：Lopadotemachoselachogaleokranioleipsanodrimhypotrimmatosilphioparaomelitokatakechymenokichlepikossyphophattoperisteralektryonoptekephalliokigklopeleiolagoiosiraiobaphetraganopterygon。</p>
+<p>超长 URL：<a
+href="https://example.com/markdown/theme/preview/a/very/long/path/that/should/wrap/or/overflow/gracefully?parameter=abcdefghijklmnopqrstuvwxyz0123456789&amp;another_parameter=theme-testing"
+class="uri">https://example.com/markdown/theme/preview/a/very/long/path/that/should/wrap/or/overflow/gracefully?parameter=abcdefghijklmnopqrstuvwxyz0123456789&amp;another_parameter=theme-testing</a></p>
+<h3 id="中英文与数字混排">18.2 中英文与数字混排</h3>
+<p>Typography 不只是选择 font-family，还包括
+font-size、font-weight、line-height、letter-spacing 和 paragraph
+spacing。版本号 v1.2.3，日期 2026-07-18，金额 ¥1,234.56，比例
+99.9%。</p>
+<h3 id="标点挤压观察">18.3 标点挤压观察</h3>
+<p>“引号中的文本”，“连续逗号”，（圆括号），【方头括号】，《书名号》；省略号……破折号——连接号—短横线–连字符-。</p>
+<h3 id="连续样式组合">18.4 连续样式组合</h3>
+<p><strong>粗体开头 <em>内部斜体</em> 回到粗体</strong>，<del>删除线内含
+<code>code</code></del>，<strong><em><a
+href="https://example.com">粗斜体链接</a></em></strong>，==高亮中有
+<strong>粗体</strong>==。</p>
+<h3 id="空元素与短元素">18.5 空元素与短元素</h3>
+<p>短段落。</p>
+<p><code>x</code></p>
+<blockquote>
+<p>引</p>
+</blockquote>
+<ul>
+<li>项</li>
+</ul>
+<hr />
+<h2 id="可选扩展语法兼容性">19. 可选扩展语法兼容性</h2>
+<blockquote>
+<p>下列语法常见于 Pandoc、Markdown Extra、Kramdown、Obsidian
+或特定静态站点生成器，Typora
+不一定渲染。保留这些样例可用于观察“未支持语法”的源码显示效果。</p>
+</blockquote>
+<h3 id="缩写-abbreviation">19.1 缩写 Abbreviation</h3>
+<p><em>[HTML]: HyperText Markup Language </em>[CSS]: Cascading Style
+Sheets</p>
+<p>HTML 与 CSS 是网页主题的基础。</p>
+<h3 id="pandoc-引用">19.2 Pandoc 引用</h3>
+<p>主题与可读性的关系可参考示例文献 <span class="citation"
+data-cites="theme2026">[@theme2026, pp. 10-12]</span>。</p>
+<h3 id="属性列表-attribute-list">19.3 属性列表 Attribute List</h3>
+<p>这段文本尝试附加属性。{#custom-id .custom-class}</p>
+<h3 id="提示框-admonition">19.4 提示框 / Admonition</h3>
+<blockquote>
+<p>[!NOTE] 这是 Note 提示框语法，常见于 GitHub、Obsidian
+和部分文档工具。</p>
+</blockquote>
+<blockquote>
+<p>[!TIP] 使用开发者工具检查元素，可以快速定位主题选择器。</p>
+</blockquote>
+<blockquote>
+<p>[!WARNING] 不同渲染器对扩展语法的支持并不一致。</p>
+</blockquote>
+<blockquote>
+<p>[!CAUTION] 修改主题前建议保留备份。</p>
+</blockquote>
+<h3 id="wiki-链接与标签">19.5 Wiki 链接与标签</h3>
+<p>Wiki 链接：[[另一个文档]] 嵌入：![[示例图片.png]]
+标签：#MarkdownTheme</p>
+<hr />
+<h2 id="打印与分页测试">20. 打印与分页测试</h2>
+<p>下面的 HTML 元素可在导出 PDF
+或打印时强制分页，具体行为取决于主题的打印样式。</p>
+<div style="page-break-after: always;">
+
+</div>
+<h3 id="分页后的标题">分页后的标题</h3>
+<p>如果导出或打印样式支持
+<code>page-break-after</code>，这段内容应从新的一页开始。请检查页边距、页眉页脚、链接颜色、代码块分页、表格断行和图片缩放。</p>
+<hr />
+<h2 id="综合排版示例">21. 综合排版示例</h2>
+<h3 id="为何要制作-markdown-主题">为何要制作 Markdown 主题？</h3>
+<p>一个优秀的 Markdown
+主题不仅要“好看”，还应当在<strong>长时间阅读</strong>、<em>快速扫描</em>、代码审阅和打印导出时保持清晰。设计时可以重点关注以下方面：</p>
+<ol type="1">
+<li><strong>建立层级</strong>：六级标题应当清晰可辨，但不应只依靠字号差异。</li>
+<li><strong>控制行宽</strong>：正文行宽通常在 60–90
+个字符之间更利于阅读。</li>
+<li><strong>保持节奏</strong>：标题、段落、列表、引用和代码块之间需要一致的垂直间距。</li>
+<li><strong>保证对比度</strong>：正文、次要文字、链接和边框都应符合可访问性要求。</li>
+<li><strong>覆盖边界情况</strong>：长
+URL、宽表格、嵌套列表和大公式不能破坏布局。</li>
+</ol>
+<blockquote>
+<p><strong>设计提示：</strong>
+不要只在一篇短文中测试主题。包含多种元素、长短内容和嵌套结构的测试文档更容易暴露问题。</p>
+</blockquote>
+<p>下面给出一个简单的主题变量示例：</p>
+<div class="sourceCode" id="cb24"><pre
+class="sourceCode css"><code class="sourceCode css"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="in">:root</span> {</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="va">--bg</span><span class="ch">:</span> <span class="cn">#ffffff</span><span class="op">;</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="va">--fg</span><span class="ch">:</span> <span class="cn">#1f2937</span><span class="op">;</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>  <span class="va">--muted</span><span class="ch">:</span> <span class="cn">#64748b</span><span class="op">;</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>  <span class="va">--accent</span><span class="ch">:</span> <span class="cn">#2563eb</span><span class="op">;</span></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>  <span class="va">--border</span><span class="ch">:</span> <span class="cn">#e2e8f0</span><span class="op">;</span></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>  <span class="va">--code-bg</span><span class="ch">:</span> <span class="cn">#f8fafc</span><span class="op">;</span></span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>  <span class="va">--radius</span><span class="ch">:</span> <span class="dv">8</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">检查项目</th>
+<th style="text-align: center;">状态</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">标题层级</td>
+<td style="text-align: center;">✅</td>
+<td>检查 H1–H6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">正文可读性</td>
+<td style="text-align: center;">✅</td>
+<td>检查中英文混排</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">代码高亮</td>
+<td style="text-align: center;">⬜</td>
+<td>切换多个语言</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">深色模式</td>
+<td style="text-align: center;">⬜</td>
+<td>检查对比度</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">打印/PDF</td>
+<td style="text-align: center;">⬜</td>
+<td>检查分页效果</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="结束检查清单">22. 结束检查清单</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />YAML Front Matter
+显示正常</label></li>
+<li><label><input type="checkbox" />目录层级与跳转正常</label></li>
+<li><label><input type="checkbox" />H1–H6 标题层级清晰</label></li>
+<li><label><input
+type="checkbox" />正文、粗体、斜体、删除线、高亮显示正常</label></li>
+<li><label><input
+type="checkbox" />链接、悬停、访问后状态清晰</label></li>
+<li><label><input
+type="checkbox" />图片、图注与加载失败状态合理</label></li>
+<li><label><input
+type="checkbox" />有序、无序、嵌套与任务列表对齐正确</label></li>
+<li><label><input
+type="checkbox" />引用块与嵌套引用层级清晰</label></li>
+<li><label><input
+type="checkbox" />表格在窄窗口下不会破坏布局</label></li>
+<li><label><input
+type="checkbox" />行内代码和多语言代码块显示正常</label></li>
+<li><label><input type="checkbox" />数学公式不会溢出页面</label></li>
+<li><label><input type="checkbox" />脚注与返回链接样式正常</label></li>
+<li><label><input type="checkbox" />Mermaid
+和其他图表显示正常</label></li>
+<li><label><input type="checkbox" />原生 HTML 元素与 SVG
+显示合理</label></li>
+<li><label><input type="checkbox" />长单词、长 URL
+和长代码可正确换行或滚动</label></li>
+<li><label><input
+type="checkbox" />浅色模式与深色模式均有足够对比度</label></li>
+<li><label><input type="checkbox" />打印或导出 PDF
+的分页与颜色正常</label></li>
+</ul>
+<hr />
+<p style="text-align:center;">
+<strong>Markdown 主题测试完成</strong><br><small>End of document ·
+2026-07-18</small>
+</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document"
+role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>链接章节所使用的脚注，可以检查返回正文的反向链接样式。<a
+href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>这是第一条脚注的内容。<a href="#fnref2"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>这是第一条脚注的内容。<a href="#fnref3"
+class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>这是一条较长的脚注。</p>
+<p>脚注可以包含多个段落。后续段落需要保持正确缩进。</p>
+<ul>
+<li>脚注中的列表项</li>
+<li>第二个列表项</li>
+</ul>
+<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></li>
+<li id="fn5"><p>命名脚注的标识不会直接影响最终显示的编号。<a
+href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</main>
+</body>
+</html>
