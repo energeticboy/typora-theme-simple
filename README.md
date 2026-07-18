@@ -17,6 +17,8 @@
 - 适配 Source Mode、Focus Mode、窄窗口和打印导出
 - 仅使用本地字体，不依赖网络资源
 
+![image-20260718165638073](https://files.seeusercontent.com/2026/07/18/3Esh/image-20260718165638073.png)
+
 ## 安装方法
 
 1. 下载仓库中的 `typora-theme-simple.css`，或从 GitHub Releases 下载对应版本。
