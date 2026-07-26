@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/* Typora Theme Simple | White · Cobalt Blue · Violet + Warm Accents | v1.1.6 */
+/* Typora Theme Simple | White · Cobalt Blue · Violet + Warm Accents | v1.1.7 */
 
 :root {
   --simple-canvas:#f5f7fd; --simple-paper:#fff; --simple-ink:#25314f;
@@ -42,7 +42,7 @@
 html{font-size:16px;background:var(--simple-canvas)}
 html,body{color:var(--simple-text);background-color:var(--simple-canvas);font-family:var(--simple-font-body);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 content,#typora-content{background:var(--simple-canvas)}
-#write{box-sizing:border-box;width:min(900px,calc(100% - 64px));max-width:900px;min-height:calc(100vh - 64px);margin:32px auto 72px;padding:64px 72px 120px;color:var(--simple-text);background:var(--simple-paper);border:1px solid rgba(198,211,235,.76);border-radius:18px;box-shadow:var(--simple-shadow-paper);font-family:var(--simple-font-body);font-size:16px;line-height:1.82;letter-spacing:.012em;word-break:break-word;overflow-wrap:anywhere}
+#write{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:1280px;min-height:calc(100vh - 64px);margin:32px auto 72px;padding:56px 48px 120px;color:var(--simple-text);background:var(--simple-paper);border:1px solid rgba(198,211,235,.76);border-radius:18px;box-shadow:var(--simple-shadow-paper);font-family:var(--simple-font-body);font-size:16px;line-height:1.82;letter-spacing:.012em;word-break:break-word;overflow-wrap:anywhere}
 #write>*:first-child{margin-top:0!important} #write>*:last-child{margin-bottom:0!important}
 p{margin:.8em 0 1.1em} ::selection{color:var(--simple-orange-deep);background:var(--simple-selection);text-shadow:none}
 :focus-visible{outline:2px solid rgba(53,109,255,.75);outline-offset:2px}
@@ -128,7 +128,7 @@ p{margin:.8em 0 1.1em} ::selection{color:var(--simple-orange-deep);background:va
 #write pre code,#write .md-fences code,#write .CodeMirror code{margin:0;padding:0;color:inherit;background:transparent;border:0;border-radius:0;font-size:inherit}
 
 /* 07. Aurora Code Deck — signature code block */
-#write .md-fences,#write pre:not(.md-meta-block):not(.CodeMirror-line):not(.CodeMirror-line-like){position:relative;box-sizing:border-box;margin:1.65em 0;color:#34405e;background:var(--simple-code-bg);border:1px solid #cfdaf0;border-top:3px solid transparent;border-radius:13px;box-shadow:var(--simple-shadow-code);background-image:linear-gradient(var(--simple-code-bg),var(--simple-code-bg)),var(--simple-aurora);background-origin:border-box;background-clip:padding-box,border-box;font-family:var(--simple-font-mono);font-size:.9em;line-height:1.7;tab-size:4;overflow:auto}
+#write .md-fences,#write pre:not(.md-meta-block):not(.CodeMirror-line):not(.CodeMirror-line-like){position:relative;display:block;box-sizing:border-box;width:100%;max-width:100%;margin:1.65em auto;color:#34405e;background:var(--simple-code-bg);border:1px solid #cfdaf0;border-top:3px solid transparent;border-radius:13px;box-shadow:var(--simple-shadow-code);background-image:linear-gradient(var(--simple-code-bg),var(--simple-code-bg)),var(--simple-aurora);background-origin:border-box;background-clip:padding-box,border-box;font-family:var(--simple-font-mono);font-size:.9em;line-height:1.7;tab-size:4;overflow:auto}
 /* Aurora header band + three calm window lights */
 #write .md-fences::before,#write pre:not(.md-meta-block):not(.CodeMirror-line):not(.CodeMirror-line-like)::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:41px;border-bottom:1px solid rgba(198,211,235,.78);border-radius:10px 10px 0 0;background:radial-gradient(circle at 19px 20px,#92b5ff 0 4px,transparent 4.8px),radial-gradient(circle at 34px 20px,#a89cf1 0 4px,transparent 4.8px),radial-gradient(circle at 49px 20px,#c2a1ec 0 4px,transparent 4.8px),linear-gradient(110deg,rgba(237,243,255,.98),rgba(244,240,255,.94));pointer-events:none}
 /* Language badge; Typora exposes lang="..." on fenced blocks */
@@ -139,7 +139,7 @@ p{margin:.8em 0 1.1em} ::selection{color:var(--simple-orange-deep);background:va
 #write .md-fences .CodeMirror-scroll{overflow-x:auto!important;overflow-y:hidden!important}
 #write .md-fences .CodeMirror-lines{padding:.12rem 0 .32rem}
 #write .md-fences pre.CodeMirror-line,#write .md-fences pre.CodeMirror-line-like{padding:0 1.25rem}
-#write .md-fences .CodeMirror-gutters{min-width:2.2rem;background:rgba(235,241,253,.72)!important;border-right:1px solid rgba(198,211,235,.72)!important}
+#write .md-fences .CodeMirror-gutters{min-width:0;background:rgba(235,241,253,.72)!important;border-right:1px solid rgba(198,211,235,.72)!important}
 #write .md-fences .CodeMirror-linenumber{padding:0 .65rem 0 .42rem;color:#9ca8c1!important;font-size:.88em}
 #write .md-fences .CodeMirror-cursor{border-left:2px solid var(--simple-violet)!important}
 #write .md-fences .CodeMirror-selected,#write .md-fences .CodeMirror-line::selection,#write .md-fences .CodeMirror-line ::selection{color:var(--simple-orange-deep)!important;background:var(--simple-selection)!important}
@@ -284,7 +284,7 @@ footer,#footer{color:var(--simple-muted);background:rgba(245,247,253,.96);border
   html{font-size:15px} #write{width:100%;min-height:100vh;margin:0;padding:34px 22px 72px;border-width:0;border-radius:0;box-shadow:none}
   #write h1{font-size:2em} #write h2{font-size:1.5em}
   #write table{display:block;max-width:100%;overflow-x:auto;white-space:nowrap}
-  #write .md-fences,#write pre:not(.md-meta-block):not(.CodeMirror-line):not(.CodeMirror-line-like){margin-left:-8px;margin-right:-8px;border-radius:10px}
+  #write .md-fences,#write pre:not(.md-meta-block):not(.CodeMirror-line):not(.CodeMirror-line-like){margin-left:0;margin-right:0;border-radius:10px}
   #write blockquote{margin-left:0;margin-right:0}
 }
 
